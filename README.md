@@ -1,0 +1,1 @@
+Built a hybrid ML+DL model to predict construction project risk (Low/Medium/High) using 1000 projects . Key drivers: resource intensity, cost efficiency, scheduling gaps. Best model (MLP+XGBoost) achieved F1≈0.34. Shows risk is structural—AI enables proactive project decisions.
